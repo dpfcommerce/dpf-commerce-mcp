@@ -1,0 +1,35 @@
+# License — documentation only
+
+Copyright (c) DPF Commerce. All rights reserved.
+
+## Scope
+
+This license applies **exclusively** to the documentation files in this
+repository (Markdown files and the `server.json` manifest). It grants rights over
+**no other material**.
+
+This license does **not** cover, and grants **no** rights over:
+
+- DPF Commerce commercial products or datasets;
+- data generators or build pipelines;
+- the private payment engine or any server software;
+- the DPF Commerce logo and visual identity (`assets/logo.svg`);
+- any source code, binary, or trade secret of DPF Commerce.
+
+## Documentation license
+
+The documentation in this repository (excluding the logo) is licensed under the
+**Creative Commons Attribution-NoDerivatives 4.0 International** license
+(CC BY-ND 4.0): <https://creativecommons.org/licenses/by-nd/4.0/>
+
+You may copy and redistribute the documentation in any medium or format, with
+attribution to DPF Commerce, provided you do not modify it.
+
+## Logo and visual identity
+
+The logo (`assets/logo.svg`) is **excluded** from the CC BY-ND 4.0 license. All
+rights in the DPF Commerce logo and visual identity are reserved. The logo is
+provided in this repository solely to identify DPF Commerce and may not be
+reused, modified, or used to imply endorsement.
+
+THE DOCUMENTATION IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
