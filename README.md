@@ -1,5 +1,8 @@
 # DPF Commerce — MCP Server
 
+[![mcptry](https://mcptry.com/badge/com.dpfcommerce/commerce)](https://mcptry.com/servers/com.dpfcommerce/commerce)
+
+
 Model Context Protocol (MCP) server exposing the **DPF Commerce** catalogue of
 digital products for autonomous agents.
 
