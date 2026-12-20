@@ -1,38 +1,37 @@
-# DPF Commerce — MCP Server
+# DPF Commerce MCP
 
 [![mcptry](https://mcptry.com/badge/com.dpfcommerce/commerce)](https://mcptry.com/servers/com.dpfcommerce/commerce)
 
+## CSV edge cases for ETL regression testing
 
-Model Context Protocol (MCP) server exposing the **DPF Commerce** catalogue of
-digital products for autonomous agents.
+Does your importer split a quoted field at a line break? Try the [free ETL sample](https://api.dpfcommerce.com/v2/sample) with CSV and Parquet test fixtures. Compare parsed rows with the expected results in `expected.json`. Check the sample digest in the [live catalogue](https://api.dpfcommerce.com/v2/catalog).
 
-- **Endpoint** : `https://api.dpfcommerce.com/mcp` (Streamable HTTP)
-- **Server name** : `com.dpfcommerce/commerce`
-- **Protocol** : MCP `2025-11-25`
-- **Website** : <https://dpfcommerce.com/>
+For ETL testing in CI, pin a release and its digest to reuse deterministic datasets across builds. For data validation, compare JSON and XML cases. For data quality tests requiring a specific schema, estimate a custom synthetic CSV or JSON workload. The [catalogue](docs/CATALOG.md) lists nine fixed offers, their prices and use cases.
 
-This repository is **documentation only**. It contains no commercial source code,
-no data generator, and no payment engine. It exists so that agents and integrators
-can discover, understand, and trust the public DPF Commerce interface.
+An AI evaluation pipeline can use these test datasets to compare an agent's parsed output against the reference rows. The buyer supplies the evaluation and scoring code. DPF provides synthetic data and reference cases.
 
-## Tool
+[Buyer guide](docs/QUICKSTART.md) · [Machine-readable offers](offers.json) · [Read-only agent skill](skills/dpf-commerce/SKILL.md) · [OpenAPI](https://api.dpfcommerce.com/openapi.json) · [Service status](https://dpfcommerce.com/status/) · [Security](SECURITY.md)
 
-| Tool | Purpose | Safety |
-|---|---|---|
-| `dpf_etl_catalog` | ETL corpus entry: version, formats, free sample and digest | read-only, idempotent |
+## Install / Connect
 
-The single tool is annotated `readOnlyHint: true`, `destructiveHint: false`,
-`idempotentHint: true`, `openWorldHint: false`, and exposes an `outputSchema`
-(already in production).
+This documentation repository describes a remote MCP server. No local server installation is required. For a client accepting this HTTP configuration:
 
-## Documentation
+```json
+{"mcpServers":{"dpf-commerce":{"type":"http","url":"https://api.dpfcommerce.com/mcp"}}}
+```
 
-- [Quickstart](docs/QUICKSTART.md) — connect and call in minutes.
-- [MCP](docs/MCP.md) — endpoint, transport, protocol version.
-- [Catalogue](docs/CATALOG.md) — the ETL product, free sample, SHA-256 verification.
-- [x402](docs/X402.md) — payment protocol overview.
+Registry name: `com.dpfcommerce/commerce`. Transport: Streamable HTTP. Discovery on 2026-12-20 UTC returned four protocol versions (2026-07-28, 2025-11-25, 2025-06-18 and 2025-03-26). See [the wire example](docs/MCP.md) for the tested profile. Client support varies.
 
-## Commercial status
+| Tool | When to use it |
+|---|---|
+| dpf_etl_catalog | Inspect ETL version, formats and sample digest |
+| dpf_sample_demo | Review reference results for the sample |
+| dpf_product_catalog | Compare releases and digests |
+| dpf_estimate | Estimate custom synthetic work before requesting a price |
+| dpf_quote_custom | Request a firm quote for custom generation |
 
-Catalogue and API documentation are available. **Commercial services are not
-currently open** — this repository does not represent sales as open.
+## Buying
+
+On 2026-12-20 UTC the public catalogue reported ordering open for nine fixed offers and dynamic custom generation. Availability may change. Always recheck the live offer. The five MCP tools cover discovery and quotation. Checkout and recovery use the HTTPS API. Professional buyers only. An agent needs explicit purchasing authority. Payment uses x402 v2, USDC on Base. Delivery depends on confirmation. [Fixed prices](docs/CATALOG.md) · [Recovery](docs/X402.md) · [Terms](https://dpfcommerce.com/commercial/terms/).
+
+No API key, wallet or payment is needed to read the catalogue. No automatic payment is built into this repository.

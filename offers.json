@@ -1,0 +1,131 @@
+{
+  "as_of_utc": "2026-12-20T03:34:37.074205+00:00",
+  "source": "https://api.dpfcommerce.com/v2/catalog",
+  "amount_unit": "microUSDC",
+  "fixed": [
+    {
+      "id": "dpf.data.etl",
+      "description": "CSV and Parquet regression corpus for testing importer behavior",
+      "version": "1.1.1",
+      "amount": "4990000",
+      "currency": "USDC",
+      "network": "eip155:8453",
+      "checkout": "/v2/products/dpf.data.etl/orders",
+      "artifact_sha256": null,
+      "license_id": "DPF-ETL-COMMERCIAL-1.1"
+    },
+    {
+      "id": "dpf.data.schema",
+      "description": "JSON and XML cases for schema validation tests",
+      "version": "1.0.0",
+      "amount": "2990000",
+      "currency": "USDC",
+      "network": "eip155:8453",
+      "checkout": "/v2/orders",
+      "artifact_sha256": "d79c1592e8a2a7ef018ca7b8c362bd40c9168ddce3a9d74d2d44266ba0005de9",
+      "license_id": "DPF-COMMERCIAL-1.1",
+      "license_sha256": "3a6cd9ef4a6e9ec8dac359e4b4318627a6c825acc673541c62baf6b905dd832c"
+    },
+    {
+      "id": "dpf.data.stress",
+      "description": "High-volume CSV and Parquet fixtures for ETL load tests",
+      "version": "1.0.0",
+      "amount": "9990000",
+      "currency": "USDC",
+      "network": "eip155:8453",
+      "checkout": "/v2/orders",
+      "artifact_sha256": "35063a8db98ddab724f224f226f2695f104f27aeae7bebb8adf86855e142ad4b",
+      "license_id": "DPF-COMMERCIAL-1.1",
+      "license_sha256": "2fe85e14b4f944beff2f761aac906af5ef65d3f32519951e0d84f3a44d070d1c"
+    },
+    {
+      "id": "dpf.eval.multiline",
+      "description": "CSV multiline field evaluation with Parquet fixtures",
+      "version": "1.0.0",
+      "amount": "4990000",
+      "currency": "USDC",
+      "network": "eip155:8453",
+      "checkout": "/v2/orders",
+      "artifact_sha256": "eb0d7323464b7cfec5f2a0ade7cdcb9700c84a7eb9fb71b1ea22a2e2a231ac88",
+      "license_id": "DPF-COMMERCIAL-1.1",
+      "license_sha256": "85b4ae4e1b9953e3517e96d1d5606a848f681edc68b16d6933f73f6328595b98"
+    },
+    {
+      "id": "dpf.eval.encoding",
+      "description": "CSV and Parquet text cases for code point and line handling tests",
+      "version": "1.0.0",
+      "amount": "2990000",
+      "currency": "USDC",
+      "network": "eip155:8453",
+      "checkout": "/v2/orders",
+      "artifact_sha256": "cced0aa35e9214598822f6e5e5eaa02cd3940cd7da732755b0298693d5177df1",
+      "license_id": "DPF-COMMERCIAL-1.1",
+      "license_sha256": "032659bd58c946489ef91f926ea0da323c519d52aecacfb1c9921bc0f650345e"
+    },
+    {
+      "id": "dpf.asset.dock",
+      "description": "Dock assets in GLB with JSON metadata for 3D integration",
+      "version": "1.0.0",
+      "amount": "9990000",
+      "currency": "USDC",
+      "network": "eip155:8453",
+      "checkout": "/v2/orders",
+      "artifact_sha256": "6917e9bf483af80547688dd9aa8c6722bee424d8413b1c397e97196b800c0185",
+      "license_id": "DPF-COMMERCIAL-1.1",
+      "license_sha256": "d52f4ef973e6a50f6b9f05c93bba13b9a3634d923055f477cb80ff792ba400ed"
+    },
+    {
+      "id": "dpf.asset.warehouse",
+      "description": "Warehouse assets in GLB with JSON metadata for 3D integration",
+      "version": "1.0.0",
+      "amount": "14990000",
+      "currency": "USDC",
+      "network": "eip155:8453",
+      "checkout": "/v2/orders",
+      "artifact_sha256": "8d2e3815a5456a47d33472d9073ebdaaa58ad3f0962f8401a0700226ff201877",
+      "license_id": "DPF-COMMERCIAL-1.1",
+      "license_sha256": "16ca63ab97c97dc121455955a2f7f896429c1a8f889992623c3c7d5c30abe660"
+    },
+    {
+      "id": "dpf.compute.cut",
+      "description": "Cutting-stock benchmark with a JSON input and solution, cut edition",
+      "version": "1.0.0",
+      "amount": "4990000",
+      "currency": "USDC",
+      "network": "eip155:8453",
+      "checkout": "/v2/orders",
+      "artifact_sha256": "2007d97bf5f05b9f3f6e1c7dbc375ea0ce8f281050d53d03faaba042efaaa63b",
+      "license_id": "DPF-COMMERCIAL-1.1",
+      "license_sha256": "37598c7d201d36b2cfd02c2460768e6876320b45d6d49999837cd8c54241c03f"
+    },
+    {
+      "id": "dpf.compute.pack",
+      "description": "Cutting-stock benchmark with a JSON input and solution, pack edition",
+      "version": "1.0.0",
+      "amount": "3990000",
+      "currency": "USDC",
+      "network": "eip155:8453",
+      "checkout": "/v2/orders",
+      "artifact_sha256": "9a83dce3901e484f92d5d5dbdcb5dc190c448fb7576255a484e0f019d7d2f4e5",
+      "license_id": "DPF-COMMERCIAL-1.1",
+      "license_sha256": "b5ee2bedafbf03b9e33b4fd6a26f9a8c3f5b03110d395449395e03a299704da5"
+    }
+  ],
+  "custom": {
+    "checkout": "/v2/orders",
+    "currency": "USDC",
+    "finality": "strict_or_eligible_inclusion",
+    "id": "dpf.dq.custom",
+    "network": "eip155:8453",
+    "pricing": "dynamic",
+    "quote": "/v2/quote",
+    "tool": "dpf_quote_custom",
+    "version": "1.0.0"
+  },
+  "workflow": "quote, checkout, status, delivery",
+  "license_sources": [
+    "https://api.dpfcommerce.com/v2/license",
+    "https://dpfcommerce.com/commercial/licence/"
+  ],
+  "custom_notice": "Review the exact commercial documents returned with the firm quote before authorizing payment."
+}
