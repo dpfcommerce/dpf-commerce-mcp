@@ -4,9 +4,11 @@
 
 ## CSV edge cases for ETL regression testing
 
-Does your importer split a quoted field at a line break? Try the [free ETL sample](https://api.dpfcommerce.com/v2/sample) with CSV and Parquet test fixtures. Compare parsed rows with the expected results in `expected.json`. Check the sample digest in the [live catalogue](https://api.dpfcommerce.com/v2/catalog).
+[Try two free CSV and Parquet regression cases](https://api.dpfcommerce.com/v2/sample). Check that a quoted line break stays inside one field and that a French-formatted amount keeps its value. Compare parsed rows with `expected.json` and verify the sample digest in the [live catalogue](https://api.dpfcommerce.com/v2/catalog).
 
-For ETL testing in CI, pin a release and its digest to reuse deterministic datasets across builds. For data validation, compare JSON and XML cases. For data quality tests requiring a specific schema, estimate a custom synthetic CSV or JSON workload. The [catalogue](docs/CATALOG.md) lists nine fixed offers, their prices and use cases.
+The full **DPF ETL** dataset includes 16 scenarios for **4.99 USDC on Base**. See the [product details](docs/CATALOG.md) for the current release, license and availability checks.
+
+For ETL testing in CI, pin a release and its digest to reuse deterministic datasets across builds. For data validation, compare JSON and XML cases. For data quality tests requiring a specific schema, estimate a custom synthetic CSV or JSON workload. See the [ETL guide](docs/CATALOG.md) and the [live catalogue](https://api.dpfcommerce.com/v2/catalog) for available offers and prices.
 
 An AI evaluation pipeline can use these test datasets to compare an agent's parsed output against the reference rows. The buyer supplies the evaluation and scoring code. DPF provides synthetic data and reference cases.
 
@@ -32,6 +34,6 @@ Registry name: `com.dpfcommerce/commerce`. Transport: Streamable HTTP. Discovery
 
 ## Buying
 
-On 2026-12-20 UTC the public catalogue reported ordering open for nine fixed offers and dynamic custom generation. Availability may change. Always recheck the live offer. The five MCP tools cover discovery and quotation. Checkout and recovery use the HTTPS API. Professional buyers only. An agent needs explicit purchasing authority. Payment uses x402 v2, USDC on Base. Delivery depends on confirmation. [Fixed prices](docs/CATALOG.md) · [Recovery](docs/X402.md) · [Terms](https://dpfcommerce.com/commercial/terms/).
+On 2026-12-20 UTC the public catalogue reported ordering open for nine fixed offers and dynamic custom generation. Availability may change. Always recheck the live offer. The five MCP tools cover discovery and quotation. Checkout and recovery use the HTTPS API. Professional buyers only. An agent needs explicit purchasing authority. Payment uses x402 v2, USDC on Base. Delivery depends on confirmation. [Live prices](https://api.dpfcommerce.com/v2/catalog) · [Recovery](docs/X402.md) · [Terms](https://dpfcommerce.com/commercial/terms/).
 
 No API key, wallet or payment is needed to read the catalogue. No automatic payment is built into this repository.
