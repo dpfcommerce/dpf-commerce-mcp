@@ -1,35 +1,18 @@
 # Quickstart — DPF Commerce MCP
 
-Connect an MCP client to the DPF Commerce catalogue in three steps.
+## Connect and discover
 
-## 1. Add the server
+Configure a Streamable HTTP client with https://api.dpfcommerce.com/mcp and follow the [connection examples](MCP.md). Clients using 2025-11-25 should send the negotiated protocol version after initialization. Run `tools/list` to check the current schemas.
 
-Streamable HTTP endpoint:
+## Try a free sample
 
-```
-https://api.dpfcommerce.com/mcp
-```
+Call `dpf_etl_catalog` with empty arguments. Compare the SHA-256 of the [free sample](https://api.dpfcommerce.com/v2/sample) with the returned sample_sha256 before extraction. Stop on mismatch. Use `dpf_sample_demo` to inspect expected results. No wallet or payment is needed for this step.
 
-Protocol version: `2025-11-25`. The client must send the header
-`MCP-Protocol-Version: 2025-11-25`.
+## Compare offers
 
-## 2. Discover the tool
+- Use `dpf_product_catalog` to compare fixed releases. See the [ETL catalogue](CATALOG.md) and [offer metadata](../offers.json).
+- For custom synthetic data, start with `dpf_estimate`. Use `dpf_quote_custom` only when you intend to request a firm quote. Never send customer records.
 
-Call `tools/list` to discover `dpf_etl_catalog` (the single tool).
+## Check availability before checkout
 
-## 3. Read the catalogue
-
-Call `dpf_etl_catalog` with empty arguments:
-
-```json
-{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"dpf_etl_catalog","arguments":{}}}
-```
-
-The result returns the product identifier, version, title, free sample URL and
-SHA-256 digest, and the current availability.
-
-## Notes
-
-- The tool is read-only and safe to call.
-- Commercial services (ordering and payment) are not open until announced.
-- The catalogue is authoritative; availability is stated in each response.
+Read the [live catalogue](https://api.dpfcommerce.com/v2/catalog). Check ordering, sales scope and the selected release. Stop if unavailable or unclear. Professional buyers only. Agents need explicit authorization covering the product, version, price, network and terms. Follow the [HTTPS checkout and recovery guide](X402.md). Keep recovery secrets out of chats, logs and issues.
