@@ -34,6 +34,8 @@ Registry name: `com.dpfcommerce/commerce`. Transport: Streamable HTTP. Discovery
 
 ## Buying
 
+[Download the R7 buyer script (ZIP, English and French instructions)](https://raw.githubusercontent.com/dpfcommerce/dpf-commerce-mcp/e1b984b41b5f80a8c232d7133217a2ac6118fe6b/dpf-r7-v2.zip). Use `list` and `prepare` to check a price without paying. After a payment attempt, use only `recover` with the same order folder.
+
 **Buying a fixed product?** Follow the [R7 direct checkout guide](docs/X402.md) to generate a private Bearer locally, pay once and recover the ZIP. Delivery can take more than 20 minutes. Custom DQ uses the classic quote flow.
 
 On 2026-12-20 UTC the public catalogue reported ordering open for nine fixed offers and dynamic custom generation. Availability may change. Always recheck the live offer. The five MCP tools cover discovery and quotation. Checkout and recovery use the HTTPS API. Professional buyers only. An agent needs explicit purchasing authority. Payment uses x402 v2, USDC on Base. Delivery depends on confirmation. [Live prices](https://api.dpfcommerce.com/v2/catalog) · [Recovery](docs/X402.md) · [Terms](https://dpfcommerce.com/commercial/terms/).
