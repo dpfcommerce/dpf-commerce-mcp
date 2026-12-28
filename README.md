@@ -34,6 +34,8 @@ Registry name: `com.dpfcommerce/commerce`. Transport: Streamable HTTP. Discovery
 
 ## Buying
 
+**Buying a fixed product?** Follow the [R7 direct checkout guide](docs/X402.md) to generate a private Bearer locally, pay once and recover the ZIP. Delivery can take more than 20 minutes. Custom DQ uses the classic quote flow.
+
 On 2026-12-20 UTC the public catalogue reported ordering open for nine fixed offers and dynamic custom generation. Availability may change. Always recheck the live offer. The five MCP tools cover discovery and quotation. Checkout and recovery use the HTTPS API. Professional buyers only. An agent needs explicit purchasing authority. Payment uses x402 v2, USDC on Base. Delivery depends on confirmation. [Live prices](https://api.dpfcommerce.com/v2/catalog) · [Recovery](docs/X402.md) · [Terms](https://dpfcommerce.com/commercial/terms/).
 
 No API key, wallet or payment is needed to read the catalogue. No automatic payment is built into this repository.
