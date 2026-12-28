@@ -34,6 +34,8 @@ Registry name: `com.dpfcommerce/commerce`. Transport: Streamable HTTP. Discovery
 
 ## Buying
 
+**R7 x402 (achat direct / direct checkout) - Bearer obligatoire / Bearer token required.**
+
 [Download the R7 buyer script (ZIP, English and French instructions)](https://raw.githubusercontent.com/dpfcommerce/dpf-commerce-mcp/e1b984b41b5f80a8c232d7133217a2ac6118fe6b/dpf-r7-v2.zip). Use `list` and `prepare` to check a price without paying. After a payment attempt, use only `recover` with the same order folder.
 
 **Buying a fixed product?** Follow the [R7 direct checkout guide](docs/X402.md) to generate a private Bearer locally, pay once and recover the ZIP. Delivery can take more than 20 minutes. Custom DQ uses the classic quote flow.
