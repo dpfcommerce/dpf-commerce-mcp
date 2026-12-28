@@ -16,7 +16,7 @@
     },
     {
       "id": "dpf.data.schema",
-      "description": "JSON and XML cases for schema validation tests",
+      "description": "2,048 synthetic records in JSON and XML with expected Unicode code point, line and double quote counts. No JSON Schema or XSD files.",
       "version": "1.0.0",
       "amount": "2990000",
       "currency": "USDC",
@@ -52,7 +52,7 @@
     },
     {
       "id": "dpf.eval.encoding",
-      "description": "CSV and Parquet text cases for code point and line handling tests",
+      "description": "UTF-8 only. CSV and Parquet cases for testing Unicode code points and line breaks.",
       "version": "1.0.0",
       "amount": "2990000",
       "currency": "USDC",
@@ -88,7 +88,7 @@
     },
     {
       "id": "dpf.compute.cut",
-      "description": "Cutting-stock benchmark with a JSON input and solution, cut edition",
+      "description": "1 linear cutting-stock problem (1D) with a solution using 6 bars.",
       "version": "1.0.0",
       "amount": "4990000",
       "currency": "USDC",
@@ -100,7 +100,7 @@
     },
     {
       "id": "dpf.compute.pack",
-      "description": "Cutting-stock benchmark with a JSON input and solution, pack edition",
+      "description": "1 linear cutting-stock problem (1D) with a solution using 5 bars.",
       "version": "1.0.0",
       "amount": "3990000",
       "currency": "USDC",
