@@ -2,11 +2,44 @@
 
 [![mcptry](https://mcptry.com/badge/com.dpfcommerce/commerce)](https://mcptry.com/servers/com.dpfcommerce/commerce)
 
+## Pricing · Tarifs
+
+**EN · Two free ETL cases. Nine fixed-price products from 2.99 USDC each.**
+
+**FR · Deux cas ETL gratuits. Neuf produits à prix fixe dès 2,99 USDC l’unité.**
+
+[Free CSV/Parquet sample · Échantillon gratuit](https://api.dpfcommerce.com/v2/sample) · [Live prices · Tarifs en vigueur (JSON)](https://api.dpfcommerce.com/v2/catalog)
+
+| USDC (EN / FR) | Product ID | English | Français |
+|---:|---|---|---|
+| 2.99 / 2,99 | `dpf.data.schema` | 2,048 JSON/XML records with expected counts | 2 048 enregistrements JSON/XML avec résultats de référence |
+| 2.99 / 2,99 | `dpf.eval.encoding` | UTF-8 text and line breaks in CSV and Parquet | Texte UTF-8 et sauts de ligne en CSV et Parquet |
+| 3.99 / 3,99 | `dpf.compute.pack` | Linear cutting problem with a five-bar solution | Problème de découpe linéaire avec solution à cinq barres |
+| 4.99 / 4,99 | `dpf.data.etl` | Full CSV/Parquet ETL corpus, 16 scenarios | Corpus ETL CSV/Parquet complet, 16 scénarios |
+| 4.99 / 4,99 | `dpf.eval.multiline` | Multiline CSV fields with Parquet test files | Champs CSV multilignes avec fichiers de test Parquet |
+| 4.99 / 4,99 | `dpf.compute.cut` | Linear cutting problem with a six-bar solution | Problème de découpe linéaire avec solution à six barres |
+| 9.99 / 9,99 | `dpf.data.stress` | High-volume CSV/Parquet load tests | Tests de charge CSV/Parquet à grand volume |
+| 9.99 / 9,99 | `dpf.asset.dock` | 3D dock assets in GLB with JSON metadata | Quai 3D en GLB avec métadonnées JSON |
+| 14.99 / 14,99 | `dpf.asset.warehouse` | 3D warehouse assets in GLB with JSON metadata | Entrepôt 3D en GLB avec métadonnées JSON |
+| Quote / Devis | `dpf.dq.custom` | Custom synthetic CSV or JSON, dynamic price | CSV ou JSON synthétique sur mesure, tarif dynamique |
+
+**EN** · For a first paid test, choose `dpf.eval.encoding` to check how your importer handles Unicode and line breaks. For JSON/XML, `dpf.data.schema` includes expected counts for Unicode code points, lines and double quotes. It includes no JSON Schema or XSD files.
+
+**FR** · Pour un premier test payant, choisissez `dpf.eval.encoding` pour vérifier comment votre importateur traite les caractères Unicode et les sauts de ligne. Pour le JSON/XML, `dpf.data.schema` indique les nombres attendus de points de code Unicode, de lignes et de guillemets doubles. Il ne contient aucun fichier JSON Schema ou XSD.
+
+The table reflects [offers.json](offers.json) and the catalogue snapshot from 29 December 2026. Confirm the version, availability and price in the live catalogue before ordering. For custom work, use `dpf_estimate` for workload and `dpf_quote_custom` for a firm quote. Neither tool makes a payment. Checkout uses x402 and USDC on Base.
+
+Tarifs vérifiés le 29 décembre 2026 dans [offers.json](offers.json) et la copie du catalogue. Avant de commander, confirmez la version, la disponibilité et le prix dans le catalogue en ligne. Pour le sur-mesure, `dpf_estimate` estime la charge et `dpf_quote_custom` fournit un devis ferme. Ces deux outils ne déclenchent aucun paiement.
+
+## Guide rapide en français
+
+1. Téléchargez l’échantillon gratuit. Vérifiez qu’un saut de ligne entre guillemets reste dans le même champ et qu’un montant au format français conserve sa valeur. Comparez les lignes obtenues aux résultats de `expected.json` et vérifiez l’empreinte de l’échantillon dans le catalogue.
+2. Connectez votre client MCP à `https://api.dpfcommerce.com/mcp` avec le transport Streamable HTTP et la configuration ci-dessous. Utilisez `dpf_sample_demo` pour consulter les résultats de référence, `dpf_etl_catalog` pour le corpus ETL et `dpf_product_catalog` pour les autres produits.
+3. Consultez les [versions et licences](docs/CATALOG.md) puis le [guide d’achat](docs/QUICKSTART.md). Les achats sont réservés aux professionnels. Un agent doit obtenir une autorisation explicite avant de payer en USDC sur Base via x402. La livraison dépend de la confirmation du paiement.
+
 ## CSV edge cases for ETL regression testing
 
 [Try two free CSV and Parquet regression cases](https://api.dpfcommerce.com/v2/sample). Check that a quoted line break stays inside one field and that a French-formatted amount keeps its value. Compare parsed rows with `expected.json` and verify the sample digest in the [live catalogue](https://api.dpfcommerce.com/v2/catalog).
-
-The full **DPF ETL** dataset includes 16 scenarios for **4.99 USDC on Base**. See the [product details](docs/CATALOG.md) for the current release, license and availability checks.
 
 For ETL testing in CI, pin a release and its digest to reuse deterministic datasets across builds. For data validation, compare JSON and XML cases. For data quality tests requiring a specific schema, estimate a custom synthetic CSV or JSON workload. See the [ETL guide](docs/CATALOG.md) and the [live catalogue](https://api.dpfcommerce.com/v2/catalog) for available offers and prices.
 
